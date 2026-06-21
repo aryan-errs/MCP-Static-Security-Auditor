@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mcp-security-scanner"
+version = "0.1.0"
+description = "Defensive security auditor for MCP server tool definitions"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp",
+    "pydantic>=2.0",
+    "typer>=0.12",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+]
+
+[project.scripts]
+mcp-scan = "scanner.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["scanner"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

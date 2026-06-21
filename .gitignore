@@ -1,0 +1,51 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Secrets and credentials
+.env
+.env.*
+*.key
+*.pem
+*.p12
+
+# Baseline files (contain tool hashes — commit only when intentional)
+baseline.json
+*.baseline.json
+
+# Scan output files
+*.sarif
+results.json
+results.txt
+
+# Ad-hoc tool fixture files used during manual testing
+vuln_tools.json
+clean_tools.json
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
